@@ -1,0 +1,9 @@
+<suite name="Suite"> // BS
+  <test name="Test"> // BT
+    <classes> // Ingnore
+		<class name="day22.Demo5"/> // BC BM T AM AC forwards slash indicate the ending of the tag
+		<class name="day22.Demo6"/>
+      	<class name="day22.Demo7"/> // BC BM 7A AM , BM 7B AM AC
+    </classes>
+  </test>
+</suite> 

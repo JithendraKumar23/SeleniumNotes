@@ -1,0 +1,18 @@
+<suite name="Suite" parallel="tests"> // Code will run parallely in the browser , "tests" Value is used from Convert to TestNG Dialog we will get the value for it
+<!--<suite name="Suite" parallel="none">--> // By Default it will be set to NONE
+ 
+ <test name="TestChrome">  
+ 	<parameter name="Browser" value="Chrome"/>	
+    	<classes>
+      		<class name="day22.Demo11"/>
+    	</classes>
+  </test>
+  
+  <test name="TestEdge">
+	  <parameter name="Browser" value="Edge"/>
+    	<classes>
+      		<class name="day22.Demo11"/>
+    	</classes>
+  </test>
+  
+</suite>

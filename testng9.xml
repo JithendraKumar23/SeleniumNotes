@@ -1,0 +1,13 @@
+<suite name="Suite">
+  <test name="Test">
+	  <groups>
+		  <run>
+			 <include name="user"/> // We can run the XML with include , exclude
+			 <include name="product"/>
+		  </run>
+	  </groups>
+    <classes>
+      <class name="day24.Demo7"/>
+    </classes>
+  </test>
+</suite>

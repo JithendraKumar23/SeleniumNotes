@@ -1,0 +1,11 @@
+<suite name="Suite">
+  <test name="Test">
+	  
+// Passing the Parameter to the Demo8 class , We should recieve the value in the Demo8 class using @parameter
+   <parameter name="city" value="Delhi"/>
+   
+    <classes>
+      <class name="day22.Demo8"/>
+    </classes>
+  </test>
+</suite>

@@ -1,0 +1,12 @@
+<suite name="Suite">
+  <test name="Test">
+	  <groups>
+		  <run>
+			  <include name="smoke"/> // Runing the Specific Test Method using Groups Value
+		  </run>
+	  </groups>
+    <classes>
+      <class name="day24.Demo8"/>
+    </classes>
+  </test>
+</suite>

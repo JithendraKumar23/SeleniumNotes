@@ -1,0 +1,12 @@
+<suite name="Suite">
+  <test name="Test">
+	  
+// Passing the Parameter to the Demo9 class , We should recieve the value in the Demo9 class using @parameter , @Optional annotation
+	  
+ <!--  <parameter name="city" value="Kudla"/>--> // If we comment , Bengalore will be the output
+ <parameter name="city" value="Kudla"/> // otherwise , Kudla will be the output
+    <classes>
+      <class name="day22.Demo9"/>
+    </classes>
+  </test>
+</suite>

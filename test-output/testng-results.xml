@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Login]]>
+    </line>
+    <line>
+      <![CDATA[createUSer]]>
+    </line>
+    <line>
+      <![CDATA[editUSer]]>
+    </line>
+    <line>
+      <![CDATA[deleteUSer]]>
+    </line>
+    <line>
+      <![CDATA[Login]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-23T11:50:55 IST" name="Suite" finished-at="2025-08-23T11:50:55 IST" duration-ms="36">
+    <groups>
+      <group name="EndToEnd">
+        <method signature="Demo4.createUSer()[pri:0, instance:Learning.Demo4@21de60b4]" name="createUSer" class="Learning.Demo4"/>
+        <method signature="Demo4.deleteUSer()[pri:3, instance:Learning.Demo4@21de60b4]" name="deleteUSer" class="Learning.Demo4"/>
+        <method signature="Demo4.editUSer()[pri:2, instance:Learning.Demo4@21de60b4]" name="editUSer" class="Learning.Demo4"/>
+      </group> <!-- EndToEnd -->
+      <group name="LOGIN">
+        <method signature="Demo4.createUSer()[pri:0, instance:Learning.Demo4@21de60b4]" name="createUSer" class="Learning.Demo4"/>
+      </group> <!-- LOGIN -->
+    </groups>
+    <test started-at="2025-08-23T11:50:55 IST" name="Chrome Browser Test" finished-at="2025-08-23T11:50:55 IST" duration-ms="36">
+      <class name="Learning.Demo4">
+        <test-method is-config="true" signature="logIn()[pri:0, instance:Learning.Demo4@21de60b4]" started-at="2025-08-23T11:50:55 IST" name="logIn" finished-at="2025-08-23T11:50:55 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logIn -->
+        <test-method signature="createUSer()[pri:0, instance:Learning.Demo4@21de60b4]" started-at="2025-08-23T11:50:55 IST" name="createUSer" finished-at="2025-08-23T11:50:55 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[createUSer]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createUSer -->
+        <test-method signature="editUSer()[pri:2, instance:Learning.Demo4@21de60b4]" started-at="2025-08-23T11:50:55 IST" name="editUSer" finished-at="2025-08-23T11:50:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[editUSer]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- editUSer -->
+        <test-method signature="deleteUSer()[pri:3, instance:Learning.Demo4@21de60b4]" started-at="2025-08-23T11:50:55 IST" name="deleteUSer" finished-at="2025-08-23T11:50:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[deleteUSer]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteUSer -->
+        <test-method is-config="true" signature="logOut()[pri:0, instance:Learning.Demo4@21de60b4]" started-at="2025-08-23T11:50:55 IST" name="logOut" finished-at="2025-08-23T11:50:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logOut -->
+      </class> <!-- Learning.Demo4 -->
+    </test> <!-- Chrome Browser Test -->
+  </suite> <!-- Suite -->
+</testng-results>

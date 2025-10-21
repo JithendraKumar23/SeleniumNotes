@@ -1,0 +1,13 @@
+<suite name="Suite">
+  <test name="Test">
+	
+// Passing the Parameter to the Demo10 class , We should recieve the value in the Demo10 class using @parameter , @Optional annotation
+	
+ <parameter name="city" value="Kudla"/>
+ <parameter name="Code" value="0001"/>
+ 
+    <classes>
+      <class name="day22.Demo10"/>
+    </classes>
+  </test>
+</suite>
